@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="MarketBrief" />
+  <title>Cairo Market Brief</title>
+  <link rel="manifest" href="manifest.json" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .safe-top { padding-top: max(1rem, env(safe-area-inset-top)); }
+    .safe-bottom { padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen antialiased">
+  <div class="max-w-md mx-auto min-h-screen flex flex-col bg-slate-950 border-x border-slate-900/80">
+    <header class="safe-top sticky top-0 z-20 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80 px-4 py-3">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+            <h1 class="text-base font-semibold tracking-tight text-white">Market Brief</h1>
+          </div>
+          <p id="cairoClock" class="text-xs text-slate-400 mt-0.5">Cairo (Africa/Cairo) • Loading...</p>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <button id="refreshBtn" type="button" title="Refresh Brief"
+            class="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-95 text-slate-300 border border-slate-800 transition">
+            <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+          </button>
+          <button id="installBtn" type="button" title="Add to iPhone Home Screen"
+            class="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-95 text-sky-400 border border-slate-800 transition">
+            <i data-lucide="smartphone" class="w-4 h-4"></i>
+          </button>
+          <button id="settingsBtn" type="button" title="Feed Settings"
+            class="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-95 text-slate-300 border border-slate-800 transition">
+            <i data-lucide="settings" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 px-4 py-4 space-y-5 safe-bottom">
+      <div id="statusBanner" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-slate-400">
+        <span id="feedStatusText">Sample Brief • Configure your GitHub Pages JSON URL in Settings</span>
+        <span id="updatedBadge" class="text-slate-300 font-medium whitespace-nowrap">08:00 EET</span>
+      </div>
+
+      <section class="rounded-2xl bg-gradient-to-br from-sky-950/60 to-slate-900 border border-sky-800/40 p-4">
+        <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-sky-400 mb-2">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>What Matters Today</span>
+        </div>
+        <p id="summaryText" class="text-sm text-slate-200 leading-relaxed"></p>
+      </section>
+
+      <section>
+        <div class="flex items-center justify-between mb-2.5">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-400">Market Snapshot</h2>
+          <span class="text-[11px] text-slate-500">Latest Close (Delayed)</span>
+        </div>
+        <div id="benchmarksGrid" class="grid grid-cols-2 gap-2.5"></div>
+      </section>
+
+      <section>
+        <div class="flex items-center justify-between mb-3 gap-2">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-400">US Releases (Cairo Time)</h2>
+          <div class="inline-flex rounded-lg bg-slate-900 p-0.5 border border-slate-800 text-xs">
+            <button type="button" data-filter="All" class="filter-btn px-2.5 py-1 rounded-md font-medium bg-sky-600 text-white transition">All</button>
+            <button type="button" data-filter="High" class="filter-btn px-2.5 py-1 rounded-md font-medium text-slate-400 hover:text-slate-200 transition">High</button>
+            <button type="button" data-filter="Medium" class="filter-btn px-2.5 py-1 rounded-md font-medium text-slate-400 hover:text-slate-200 transition">Med</button>
+          </div>
+        </div>
+        <div id="releasesList" class="space-y-2.5"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-end sm:items-center justify-center p-4">
+    <div class="w-full max-w-md rounded-2xl bg-slate-900 border border-slate-800 p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-semibold text-white">Brief Feed Settings</h3>
+        <button id="closeSettingsBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="space-y-2">
+        <label for="feedUrlInput" class="block text-xs font-medium text-slate-300">
+          Public <code class="text-sky-400">brief.json</code> URL (e.g. GitHub Pages)
+        </label>
+        <input id="feedUrlInput" type="url" placeholder="https://username.github.io/market-brief/brief.json"
+          class="w-full rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-500" />
+        <p class="text-xs text-slate-400">Leave blank to load ./brief.json from this site.</p>
+      </div>
+      <div id="modalFeedback" class="hidden text-xs rounded-lg px-3 py-2"></div>
+      <div class="flex items-center gap-2 pt-1">
+        <button id="resetDemoBtn" type="button"
+          class="flex-1 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-medium text-slate-200 transition">
+          Use Sample Data
+        </button>
+        <button id="saveSettingsBtn" type="button"
+          class="flex-1 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-xs font-semibold text-white transition">
+          Save &amp; Load
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="installModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-end sm:items-center justify-center p-4">
+    <div class="w-full max-w-md rounded-2xl bg-slate-900 border border-slate-800 p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-semibold text-white">Add to iPhone Home Screen</h3>
+        <button id="closeInstallBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <ol class="space-y-3 text-sm text-slate-300">
+        <li class="flex gap-3">
+          <span class="flex-shrink-0 w-6 h-6 rounded-full bg-sky-950 text-sky-400 border border-sky-800/60 flex items-center justify-center text-xs font-semibold">1</span>
+          <span>Open your deployed GitHub Pages link in <strong>Safari</strong> on your iPhone.</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="flex-shrink-0 w-6 h-6 rounded-full bg-sky-950 text-sky-400 border border-sky-800/60 flex items-center justify-center text-xs font-semibold">2</span>
+          <span>Tap the <strong>Share</strong> icon at the bottom of Safari.</span>
+        </li>
+        <li class="flex gap-3">
+          <span class="flex-shrink-0 w-6 h-6 rounded-full bg-sky-950 text-sky-400 border border-sky-800/60 flex items-center justify-center text-xs font-semibold">3</span>
+          <span>Tap <strong>Add to Home Screen</strong>.</span>
+        </li>
+      </ol>
+      <button id="gotItInstallBtn" type="button"
+        class="w-full py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-xs font-semibold text-white transition">
+        Got it
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const SAMPLE_BRIEF = {
+      generatedAtCairo: "08:00 EET",
+      summary: "US CPI and weekly jobless claims headline today's macro calendar at 15:30 Cairo time. Equity benchmarks closed firmer overnight while the 10-year Treasury yield eased slightly ahead of inflation data.",
+      benchmarks: [
+        { name: "S&P 500", price: "6,042.18", changePct: "+0.48%", positive: true },
+        { name: "Nasdaq", price: "19,884.50", changePct: "+0.72%", positive: true },
+        { name: "US 10Y Yield", price: "4.24%", changePct: "-0.85%", positive: false },
+        { name: "VIX", price: "14.12", changePct: "-3.10%", positive: false },
+        { name: "Gold", price: "$2,678.40", changePct: "+0.34%", positive: true },
+        { name: "USD / EGP", price: "50.65", changePct: "+0.06%", positive: true }
+      ],
+      releases: [
+        { timeCairo: "15:30", event: "US Consumer Price Index (CPI) YoY", impact: "High", estimate: "2.7%", previous: "2.6%", actual: null },
+        { timeCairo: "15:30", event: "Initial Jobless Claims", impact: "High", estimate: "220K", previous: "224K", actual: null },
+        { timeCairo: "17:00", event: "Wholesale Inventories MoM", impact: "Medium", estimate: "0.2%", previous: "0.2%", actual: null },
+        { timeCairo: "20:00", event: "30-Year Bond Auction", impact: "Medium", estimate: "—", previous: "4.41%", actual: null }
+      ]
+    };
+
+    const STORAGE_KEY = "cairo_market_brief_feed_url";
+    let currentFilter = "All";
+    let currentBrief = SAMPLE_BRIEF;
+
+    function getSavedFeedUrl() {
+      try { return localStorage.getItem(STORAGE_KEY) || ""; } catch { return ""; }
+    }
+
+    function saveFeedUrl(url) {
+      try {
+        if (url) localStorage.setItem(STORAGE_KEY, url);
+        else localStorage.removeItem(STORAGE_KEY);
+      } catch {}
+    }
+
+    function updateCairoClock() {
+      const now = new Date();
+      const formatted = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Africa/Cairo",
+        weekday: "short",
+        day: "2-digit",
+        month: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        timeZoneName: "short"
+      }).format(now);
+      document.getElementById("cairoClock").textContent = `Cairo • ${formatted}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderBrief() {
+      document.getElementById("summaryText").textContent = currentBrief.summary || "No summary available.";
+      document.getElementById("updatedBadge").textContent = currentBrief.generatedAtCairo || "—";
+
+      const grid = document.getElementById("benchmarksGrid");
+      grid.innerHTML = "";
+      (currentBrief.benchmarks || []).forEach((item) => {
+        const isPos = item.positive !== undefined ? item.positive : String(item.changePct).startsWith("+");
+        const badgeClass = isPos ? "text-emerald-400 bg-emerald-950/60" : "text-rose-400 bg-rose-950/60";
+        const card = document.createElement("div");
+        card.className = "rounded-xl bg-slate-900 border border-slate-800/90 p-3 flex flex-col justify-between";
+        card.innerHTML = `
+          <div class="text-xs text-slate-400 font-medium">${escapeHtml(item.name)}</div>
+          <div class="flex items-baseline justify-between mt-1.5 gap-1">
+            <span class="text-sm font-semibold text-white">${escapeHtml(item.price)}</span>
+            <span class="text-[11px] font-medium px-1.5 py-0.5 rounded-md ${badgeClass}">${escapeHtml(item.changePct)}</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+
+      const list = document.getElementById("releasesList");
+      list.innerHTML = "";
+      const filtered = (currentBrief.releases || []).filter((r) =>
+        currentFilter === "All" ? true : r.impact === currentFilter
+      );
+
+      if (filtered.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "rounded-xl bg-slate-900/60 border border-slate-800 p-4 text-center text-xs text-slate-400";
+        empty.textContent = `No ${currentFilter.toLowerCase()}-impact US releases scheduled today.`;
+        list.appendChild(empty);
+        return;
+      }
+
+      filtered.forEach((ev) => {
+        const isHigh = ev.impact === "High";
+        const pillClass = isHigh
+          ? "bg-rose-950/80 text-rose-300 border-rose-800/60"
+          : "bg-amber-950/70 text-amber-300 border-amber-800/50";
+        const actualHtml = ev.actual
+          ? `<span class="text-sky-400 font-semibold">Actual: ${escapeHtml(ev.actual)}</span>`
+          : `<span class="text-slate-500">Pending</span>`;
+
+        const card = document.createElement("div");
+        card.className = "rounded-xl bg-slate-900 border border-slate-800/90 p-3.5 space-y-2";
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-semibold text-sky-400">${escapeHtml(ev.timeCairo)} Cairo</span>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-full border ${pillClass}">${escapeHtml(ev.impact)}</span>
+          </div>
+          <div class="text-sm font-medium text-slate-100 leading-snug">${escapeHtml(ev.event)}</div>
+          <div class="flex items-center justify-between text-xs text-slate-400 pt-1 border-t border-slate-800/80">
+            <span>Est: <strong class="text-slate-200">${escapeHtml(ev.estimate || "—")}</strong> • Prev: <strong class="text-slate-200">${escapeHtml(ev.previous || "—")}</strong></span>
+            ${actualHtml}
+          </div>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    async function loadBrief(url) {
+      const statusEl = document.getElementById("feedStatusText");
+      if (!url) {
+        currentBrief = SAMPLE_BRIEF;
+        statusEl.textContent = "Sample Brief • Set your GitHub Pages JSON URL in Settings";
+        renderBrief();
+        return true;
+      }
+
+      statusEl.textContent = "Loading brief...";
+      try {
+        const res = await fetch(url, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        currentBrief = data;
+        statusEl.textContent = "Live Feed • Synced from your brief.json";
+        renderBrief();
+        return true;
+      } catch (err) {
+        currentBrief = SAMPLE_BRIEF;
+        statusEl.textContent = `Feed error (${err.message}) • Showing sample data`;
+        renderBrief();
+        return false;
+      }
+    }
+
+    function showModalFeedback(msg, isError) {
+      const el = document.getElementById("modalFeedback");
+      el.textContent = msg;
+      el.className = `text-xs rounded-lg px-3 py-2 ${isError ? "bg-rose-950 text-rose-300 border border-rose-800" : "bg-emerald-950 text-emerald-300 border border-emerald-800"}`;
+      el.classList.remove("hidden");
+    }
+
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll(".filter-btn").forEach((b) => {
+          const active = b.dataset.filter === currentFilter;
+          b.className = active
+            ? "filter-btn px-2.5 py-1 rounded-md font-medium bg-sky-600 text-white transition"
+            : "filter-btn px-2.5 py-1 rounded-md font-medium text-slate-400 hover:text-slate-200 transition";
+        });
+        renderBrief();
+      });
+    });
+
+    document.getElementById("refreshBtn").addEventListener("click", () => {
+      loadBrief(getSavedFeedUrl() || "./brief.json");
+    });
+
+    const settingsModal = document.getElementById("settingsModal");
+    const installModal = document.getElementById("installModal");
+
+    document.getElementById("settingsBtn").addEventListener("click", () => {
+      document.getElementById("feedUrlInput").value = getSavedFeedUrl();
+      document.getElementById("modalFeedback").classList.add("hidden");
+      settingsModal.classList.remove("hidden");
+    });
+
+    document.getElementById("closeSettingsBtn").addEventListener("click", () => settingsModal.classList.add("hidden"));
+    document.getElementById("resetDemoBtn").addEventListener("click", () => {
+      saveFeedUrl("");
+      document.getElementById("feedUrlInput").value = "";
+      loadBrief("");
+      settingsModal.classList.add("hidden");
+    });
+
+    document.getElementById("saveSettingsBtn").addEventListener("click", async () => {
+      const url = document.getElementById("feedUrlInput").value.trim();
+      if (url && !url.startsWith("https://")) {
+        showModalFeedback("Please enter a valid https:// URL.", true);
+        return;
+      }
+      saveFeedUrl(url);
+      const ok = await loadBrief(url || "./brief.json");
+      if (ok) settingsModal.classList.add("hidden");
+      else showModalFeedback("Could not fetch that URL. Showing sample data instead.", true);
+    });
+
+    document.getElementById("installBtn").addEventListener("click", () => installModal.classList.remove("hidden"));
+    document.getElementById("closeInstallBtn").addEventListener("click", () => installModal.classList.add("hidden"));
+    document.getElementById("gotItInstallBtn").addEventListener("click", () => installModal.classList.add("hidden"));
+
+    updateCairoClock();
+    setInterval(updateCairoClock, 30000);
+    loadBrief(getSavedFeedUrl() || "./brief.json");
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+    if (window.lucide) lucide.createIcons();
+  </script>
+</body>
+</html>
