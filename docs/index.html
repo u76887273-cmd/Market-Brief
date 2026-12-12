@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
   <meta name="apple-mobile-web-app-title" content="MarketBrief" />
   <title>Cairo Market Brief</title>
   <link rel="manifest" href="manifest.json" />
@@ -15,13 +15,12 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-tap-highlight-color: transparent;
     }
-    .safe-top { padding-top: max(1rem, env(safe-area-inset-top)); }
     .safe-bottom { padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
   </style>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen antialiased">
   <div class="max-w-md mx-auto min-h-screen flex flex-col bg-slate-950 border-x border-slate-900/80">
-    <header class="safe-top sticky top-0 z-20 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80 px-4 py-3">
+    <header class="sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md border-b border-slate-800/80 px-4 pb-3" style="padding-top: max(1rem, env(safe-area-inset-top));">
       <div class="flex items-center justify-between gap-2">
         <div>
           <div class="flex items-center gap-2">
@@ -225,7 +224,9 @@
       if (filtered.length === 0) {
         const empty = document.createElement("div");
         empty.className = "rounded-xl bg-slate-900/60 border border-slate-800 p-4 text-center text-xs text-slate-400";
-        empty.textContent = `No ${currentFilter.toLowerCase()}-impact US releases scheduled today.`;
+        empty.textContent = currentFilter === "All"
+          ? "No US releases scheduled today."
+          : `No ${currentFilter.toLowerCase()}-impact US releases scheduled today.`;
         list.appendChild(empty);
         return;
       }
