@@ -1,5 +1,5 @@
 {
-  "generatedAtCairo": "15:04 EET",
+  "generatedAtCairo": "15:05 EET",
   "summary": "No high-impact US macro releases scheduled today. Review overnight benchmark moves below.",
   "benchmarks": [
     {
@@ -22,14 +22,14 @@
     },
     {
       "name": "VIX",
-      "price": "23.64",
-      "changePct": "+1.68%",
+      "price": "23.62",
+      "changePct": "+1.59%",
       "positive": true
     },
     {
       "name": "Gold",
-      "price": "$3,736.20",
-      "changePct": "-0.20%",
+      "price": "$3,734.60",
+      "changePct": "-0.24%",
       "positive": false
     },
     {
