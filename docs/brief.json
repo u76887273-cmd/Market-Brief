@@ -1,5 +1,5 @@
 {
-  "generatedAtCairo": "02:48 EET",
+  "generatedAtCairo": "04:17 EET",
   "summary": "No high-impact US macro releases scheduled today. Review overnight benchmark moves below.",
   "benchmarks": [
     {
@@ -28,15 +28,15 @@
     },
     {
       "name": "Gold",
-      "price": "$3,753.40",
-      "changePct": "+0.20%",
-      "positive": true
+      "price": "$3,727.30",
+      "changePct": "-0.44%",
+      "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "54.22",
-      "changePct": "+0.43%",
-      "positive": true
+      "price": "53.98",
+      "changePct": "-0.44%",
+      "positive": false
     }
   ],
   "releases": []
