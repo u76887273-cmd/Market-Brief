@@ -1,41 +1,41 @@
 {
-  "generatedAtCairo": "15:05 EET",
+  "generatedAtCairo": "23:03 EET",
   "summary": "No high-impact US macro releases scheduled today. Review overnight benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,066.17",
-      "changePct": "+0.28%",
-      "positive": true
+      "price": "6,984.57",
+      "changePct": "-1.15%",
+      "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "23,587.96",
-      "changePct": "+1.09%",
-      "positive": true
+      "price": "23,308.75",
+      "changePct": "-1.18%",
+      "positive": false
     },
     {
       "name": "US 10Y Yield",
-      "price": "4.88%",
-      "changePct": "-0.93%",
+      "price": "4.86%",
+      "changePct": "-0.49%",
       "positive": false
     },
     {
       "name": "VIX",
-      "price": "23.62",
-      "changePct": "+1.59%",
+      "price": "24.13",
+      "changePct": "+3.78%",
       "positive": true
     },
     {
       "name": "Gold",
-      "price": "$3,734.60",
-      "changePct": "-0.24%",
+      "price": "$3,688.80",
+      "changePct": "-1.47%",
       "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "54.25",
-      "changePct": "+0.06%",
+      "price": "54.27",
+      "changePct": "+0.10%",
       "positive": true
     }
   ],
