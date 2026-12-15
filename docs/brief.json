@@ -1,23 +1,23 @@
 {
-  "generatedAtCairo": "16:34 EET",
+  "generatedAtCairo": "16:36 EET",
   "summary": "Key US releases today (Cairo time): Core PPI m/m, PPI m/m. Delayed benchmark closes are updated below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,013.27",
-      "changePct": "+0.41%",
+      "price": "7,010.80",
+      "changePct": "+0.38%",
       "positive": true
     },
     {
       "name": "Nasdaq",
-      "price": "23,486.14",
-      "changePct": "+0.76%",
+      "price": "23,471.51",
+      "changePct": "+0.70%",
       "positive": true
     },
     {
       "name": "DJIA 30",
-      "price": "48,562.44",
-      "changePct": "+0.13%",
+      "price": "48,559.65",
+      "changePct": "+0.12%",
       "positive": true
     },
     {
@@ -29,19 +29,19 @@
     {
       "name": "US 10Y Yield",
       "price": "4.87%",
-      "changePct": "+0.29%",
+      "changePct": "+0.16%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "23.41",
-      "changePct": "-4.88%",
+      "price": "23.45",
+      "changePct": "-4.71%",
       "positive": false
     },
     {
       "name": "Gold",
-      "price": "$3,703.80",
-      "changePct": "+0.38%",
+      "price": "$3,702.80",
+      "changePct": "+0.36%",
       "positive": true
     },
     {
