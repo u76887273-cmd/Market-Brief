@@ -1,47 +1,47 @@
 {
-  "generatedAtCairo": "15:52 EET",
+  "generatedAtCairo": "18:39 EET",
   "summary": "Key US releases today (Cairo time): Core Retail Sales m/m, Retail Sales m/m. Delayed benchmark closes are updated below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "6,893.46",
-      "changePct": "-1.30%",
-      "positive": false
+      "price": "6,903.87",
+      "changePct": "+0.15%",
+      "positive": true
     },
     {
       "name": "Nasdaq",
-      "price": "23,106.43",
-      "changePct": "-0.87%",
-      "positive": false
+      "price": "23,108.00",
+      "changePct": "+0.01%",
+      "positive": true
     },
     {
       "name": "DJIA 30",
-      "price": "47,713.51",
-      "changePct": "-1.62%",
+      "price": "47,705.42",
+      "changePct": "-0.02%",
       "positive": false
     },
     {
       "name": "Japan 225",
-      "price": "58,033.11",
-      "changePct": "-0.28%",
+      "price": "58,198.21",
+      "changePct": "-0.83%",
       "positive": false
     },
     {
       "name": "US 10Y Yield",
-      "price": "4.88%",
-      "changePct": "+0.79%",
+      "price": "4.87%",
+      "changePct": "+0.58%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "24.40",
-      "changePct": "-3.94%",
+      "price": "25.13",
+      "changePct": "-1.06%",
       "positive": false
     },
     {
       "name": "Gold",
-      "price": "$3,651.70",
-      "changePct": "-2.31%",
+      "price": "$3,636.80",
+      "changePct": "-2.71%",
       "positive": false
     },
     {
