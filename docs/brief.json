@@ -1,5 +1,5 @@
 {
-  "generatedAtCairo": "03:51 EET",
+  "generatedAtCairo": "15:52 EET",
   "summary": "Key US releases today (Cairo time): Core Retail Sales m/m, Retail Sales m/m. Delayed benchmark closes are updated below.",
   "benchmarks": [
     {
@@ -22,33 +22,33 @@
     },
     {
       "name": "Japan 225",
-      "price": "57,072.20",
-      "changePct": "-2.75%",
+      "price": "58,033.11",
+      "changePct": "-0.28%",
       "positive": false
     },
     {
       "name": "US 10Y Yield",
-      "price": "4.84%",
-      "changePct": "-0.41%",
-      "positive": false
+      "price": "4.88%",
+      "changePct": "+0.79%",
+      "positive": true
     },
     {
       "name": "VIX",
-      "price": "25.40",
-      "changePct": "+3.21%",
-      "positive": true
+      "price": "24.40",
+      "changePct": "-3.94%",
+      "positive": false
     },
     {
       "name": "Gold",
-      "price": "$3,707.20",
-      "changePct": "+0.48%",
-      "positive": true
+      "price": "$3,651.70",
+      "changePct": "-2.31%",
+      "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "54.19",
-      "changePct": "+2.70%",
-      "positive": true
+      "price": "54.15",
+      "changePct": "-0.08%",
+      "positive": false
     }
   ],
   "releases": [
