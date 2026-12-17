@@ -1,71 +1,63 @@
 {
-  "generatedAtCairo": "18:39 EET",
-  "summary": "Key US releases today (Cairo time): Core Retail Sales m/m, Retail Sales m/m. Delayed benchmark closes are updated below.",
+  "generatedAtCairo": "12:27 EET",
+  "summary": "1 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "6,903.87",
-      "changePct": "+0.15%",
+      "price": "6,974.08",
+      "changePct": "+1.17%",
       "positive": true
     },
     {
       "name": "Nasdaq",
-      "price": "23,108.00",
-      "changePct": "+0.01%",
+      "price": "23,448.50",
+      "changePct": "+1.48%",
       "positive": true
     },
     {
       "name": "DJIA 30",
-      "price": "47,705.42",
-      "changePct": "-0.02%",
-      "positive": false
+      "price": "47,916.42",
+      "changePct": "+0.43%",
+      "positive": true
     },
     {
       "name": "Japan 225",
-      "price": "58,198.21",
-      "changePct": "-0.83%",
-      "positive": false
+      "price": "59,765.96",
+      "changePct": "+2.99%",
+      "positive": true
     },
     {
       "name": "US 10Y Yield",
-      "price": "4.87%",
-      "changePct": "+0.58%",
+      "price": "4.89%",
+      "changePct": "+1.16%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "25.13",
-      "changePct": "-1.06%",
+      "price": "21.86",
+      "changePct": "-8.04%",
       "positive": false
     },
     {
       "name": "Gold",
-      "price": "$3,636.80",
-      "changePct": "-2.71%",
-      "positive": false
+      "price": "$3,704.40",
+      "changePct": "+1.80%",
+      "positive": true
     },
     {
       "name": "USD / EGP",
-      "price": "54.15",
-      "changePct": "-0.08%",
+      "price": "54.14",
+      "changePct": "-0.12%",
       "positive": false
     }
   ],
   "releases": [
     {
       "timeCairo": "15:30",
-      "event": "Core Retail Sales m/m",
-      "impact": "High",
-      "estimate": "-0.1%",
-      "previous": "0.6%",
-      "actual": null
-    },
-    {
-      "timeCairo": "15:30",
-      "event": "Retail Sales m/m",
-      "impact": "High",
-      "estimate": "0.0%",
-      "previous": "0.2%",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "Medium",
+      "estimate": "12.3",
+      "previous": "6.3",
       "actual": null
     }
   ]
