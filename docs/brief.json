@@ -1,5 +1,5 @@
 {
-  "generatedAtCairo": "12:27 EET",
+  "generatedAtCairo": "14:16 EET",
   "summary": "1 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
   "benchmarks": [
     {
@@ -34,20 +34,20 @@
     },
     {
       "name": "VIX",
-      "price": "21.86",
-      "changePct": "-8.04%",
+      "price": "21.99",
+      "changePct": "-7.49%",
       "positive": false
     },
     {
       "name": "Gold",
-      "price": "$3,704.40",
-      "changePct": "+1.80%",
+      "price": "$3,698.00",
+      "changePct": "+1.63%",
       "positive": true
     },
     {
       "name": "USD / EGP",
-      "price": "54.14",
-      "changePct": "-0.12%",
+      "price": "54.12",
+      "changePct": "-0.16%",
       "positive": false
     }
   ],
