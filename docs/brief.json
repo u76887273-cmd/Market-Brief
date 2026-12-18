@@ -1,63 +1,71 @@
 {
-  "generatedAtCairo": "16:18 EET",
-  "summary": "1 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
+  "generatedAtCairo": "13:55 EET",
+  "summary": "2 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "6,974.08",
-      "changePct": "+1.17%",
+      "price": "7,196.60",
+      "changePct": "+3.19%",
       "positive": true
     },
     {
       "name": "Nasdaq",
-      "price": "23,448.50",
-      "changePct": "+1.48%",
+      "price": "24,420.18",
+      "changePct": "+4.14%",
       "positive": true
     },
     {
       "name": "DJIA 30",
-      "price": "47,916.42",
-      "changePct": "+0.43%",
+      "price": "48,973.79",
+      "changePct": "+2.21%",
       "positive": true
     },
     {
       "name": "Japan 225",
-      "price": "59,765.96",
-      "changePct": "+2.99%",
+      "price": "60,482.35",
+      "changePct": "+1.20%",
       "positive": true
     },
     {
       "name": "US 10Y Yield",
-      "price": "4.95%",
-      "changePct": "+1.06%",
+      "price": "4.97%",
+      "changePct": "+1.55%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "22.12",
-      "changePct": "-6.94%",
-      "positive": false
-    },
-    {
-      "name": "Gold",
-      "price": "$3,685.30",
-      "changePct": "+1.28%",
+      "price": "20.82",
+      "changePct": "+2.16%",
       "positive": true
     },
     {
+      "name": "Gold",
+      "price": "$3,667.40",
+      "changePct": "-1.80%",
+      "positive": false
+    },
+    {
       "name": "USD / EGP",
-      "price": "54.04",
-      "changePct": "-0.31%",
+      "price": "54.09",
+      "changePct": "-0.15%",
       "positive": false
     }
   ],
   "releases": [
     {
-      "timeCairo": "15:30",
-      "event": "Philly Fed Manufacturing Index",
+      "timeCairo": "17:00",
+      "event": "Revised UoM Consumer Sentiment",
       "impact": "Medium",
-      "estimate": "12.3",
-      "previous": "6.3",
+      "estimate": "55.8",
+      "previous": "55.7",
+      "actual": null
+    },
+    {
+      "timeCairo": "17:00",
+      "event": "Revised UoM Inflation Expectations",
+      "impact": "Medium",
+      "estimate": "\u2014",
+      "previous": "3.5%",
       "actual": null
     }
   ]
