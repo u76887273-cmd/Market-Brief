@@ -1,23 +1,23 @@
 {
-  "generatedAtCairo": "13:55 EET",
-  "summary": "2 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
+  "generatedAtCairo": "19:02 EET",
+  "summary": "No high- or medium-impact US macro releases scheduled today. Review overnight benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,196.60",
-      "changePct": "+3.19%",
+      "price": "7,301.33",
+      "changePct": "+1.46%",
       "positive": true
     },
     {
       "name": "Nasdaq",
-      "price": "24,420.18",
-      "changePct": "+4.14%",
+      "price": "24,888.18",
+      "changePct": "+1.92%",
       "positive": true
     },
     {
       "name": "DJIA 30",
-      "price": "48,973.79",
-      "changePct": "+2.21%",
+      "price": "49,574.63",
+      "changePct": "+1.23%",
       "positive": true
     },
     {
@@ -28,45 +28,28 @@
     },
     {
       "name": "US 10Y Yield",
-      "price": "4.97%",
-      "changePct": "+1.55%",
+      "price": "4.98%",
+      "changePct": "+0.16%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "20.82",
-      "changePct": "+2.16%",
-      "positive": true
+      "price": "17.39",
+      "changePct": "-14.67%",
+      "positive": false
     },
     {
       "name": "Gold",
-      "price": "$3,667.40",
-      "changePct": "-1.80%",
+      "price": "$3,677.90",
+      "changePct": "-1.52%",
       "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "54.09",
-      "changePct": "-0.15%",
+      "price": "54.03",
+      "changePct": "-0.18%",
       "positive": false
     }
   ],
-  "releases": [
-    {
-      "timeCairo": "17:00",
-      "event": "Revised UoM Consumer Sentiment",
-      "impact": "Medium",
-      "estimate": "55.8",
-      "previous": "55.7",
-      "actual": null
-    },
-    {
-      "timeCairo": "17:00",
-      "event": "Revised UoM Inflation Expectations",
-      "impact": "Medium",
-      "estimate": "\u2014",
-      "previous": "3.5%",
-      "actual": null
-    }
-  ]
+  "releases": []
 }
