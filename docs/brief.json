@@ -1,55 +1,64 @@
 {
-  "generatedAtCairo": "16:04 EET",
-  "summary": "No high- or medium-impact US macro releases scheduled today. Review overnight benchmark moves below.",
+  "generatedAtCairo": "15:24 EET",
+  "summary": "1 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,301.33",
-      "changePct": "+1.46%",
+      "price": "7,349.16",
+      "changePct": "+0.66%",
       "positive": true
     },
     {
       "name": "Nasdaq",
-      "price": "24,888.18",
-      "changePct": "+1.92%",
+      "price": "25,017.28",
+      "changePct": "+0.52%",
       "positive": true
     },
     {
       "name": "DJIA 30",
-      "price": "49,574.63",
-      "changePct": "+1.23%",
+      "price": "49,799.83",
+      "changePct": "+0.45%",
       "positive": true
     },
     {
       "name": "Japan 225",
-      "price": "61,438.76",
-      "changePct": "+1.58%",
-      "positive": true
+      "price": "61,013.60",
+      "changePct": "-0.69%",
+      "positive": false
     },
     {
       "name": "US 10Y Yield",
-      "price": "5.00%",
-      "changePct": "+0.48%",
+      "price": "5.01%",
+      "changePct": "+0.62%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "17.46",
-      "changePct": "+0.40%",
+      "price": "18.08",
+      "changePct": "+6.35%",
       "positive": true
     },
     {
       "name": "Gold",
-      "price": "$3,644.80",
-      "changePct": "-0.90%",
+      "price": "$3,591.80",
+      "changePct": "-1.21%",
       "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "53.87",
-      "changePct": "-0.47%",
-      "positive": false
+      "price": "53.77",
+      "changePct": "+2.17%",
+      "positive": true
     }
   ],
-  "releases": []
+  "releases": [
+    {
+      "timeCairo": "17:00",
+      "event": "CB Consumer Confidence",
+      "impact": "Medium",
+      "estimate": "101.6",
+      "previous": "103.3",
+      "actual": null
+    }
+  ]
 }
