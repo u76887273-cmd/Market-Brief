@@ -1,53 +1,53 @@
 {
-  "generatedAtCairo": "16:30 EET",
+  "generatedAtCairo": "17:38 EET",
   "summary": "1 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,349.16",
-      "changePct": "+0.66%",
-      "positive": true
+      "price": "7,310.42",
+      "changePct": "-0.53%",
+      "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "25,017.28",
-      "changePct": "+0.52%",
-      "positive": true
+      "price": "24,726.73",
+      "changePct": "-1.16%",
+      "positive": false
     },
     {
       "name": "DJIA 30",
-      "price": "49,799.83",
-      "changePct": "+0.45%",
+      "price": "49,806.92",
+      "changePct": "+0.01%",
       "positive": true
     },
     {
       "name": "Japan 225",
-      "price": "61,013.60",
-      "changePct": "-0.69%",
-      "positive": false
+      "price": "61,438.76",
+      "changePct": "+1.58%",
+      "positive": true
     },
     {
       "name": "US 10Y Yield",
-      "price": "5.02%",
-      "changePct": "+0.28%",
+      "price": "5.01%",
+      "changePct": "+0.02%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "17.57",
-      "changePct": "+3.35%",
+      "price": "17.30",
+      "changePct": "+1.76%",
       "positive": true
     },
     {
       "name": "Gold",
-      "price": "$3,607.20",
-      "changePct": "-0.79%",
+      "price": "$3,626.60",
+      "changePct": "-0.26%",
       "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "53.73",
-      "changePct": "+2.10%",
+      "price": "53.70",
+      "changePct": "+2.04%",
       "positive": true
     }
   ],
