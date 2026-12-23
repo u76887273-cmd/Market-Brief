@@ -1,63 +1,79 @@
 {
-  "generatedAtCairo": "17:38 EET",
-  "summary": "1 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
+  "generatedAtCairo": "15:01 EET",
+  "summary": "Key US releases today (Cairo time): Core PCE Price Index m/m, Final GDP q/q. Delayed benchmark closes are updated below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,310.42",
-      "changePct": "-0.53%",
+      "price": "nan",
+      "changePct": "+nan%",
       "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "24,726.73",
-      "changePct": "-1.16%",
+      "price": "nan",
+      "changePct": "+nan%",
       "positive": false
     },
     {
       "name": "DJIA 30",
-      "price": "49,806.92",
-      "changePct": "+0.01%",
-      "positive": true
+      "price": "nan",
+      "changePct": "+nan%",
+      "positive": false
     },
     {
       "name": "Japan 225",
-      "price": "61,438.76",
-      "changePct": "+1.58%",
-      "positive": true
+      "price": "60,196.63",
+      "changePct": "-2.02%",
+      "positive": false
     },
     {
       "name": "US 10Y Yield",
       "price": "5.01%",
-      "changePct": "+0.02%",
+      "changePct": "+0.62%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "17.30",
-      "changePct": "+1.76%",
+      "price": "17.18",
+      "changePct": "+1.06%",
       "positive": true
     },
     {
       "name": "Gold",
-      "price": "$3,626.60",
-      "changePct": "-0.26%",
-      "positive": false
+      "price": "$3,615.40",
+      "changePct": "+0.22%",
+      "positive": true
     },
     {
       "name": "USD / EGP",
-      "price": "53.70",
-      "changePct": "+2.04%",
-      "positive": true
+      "price": "53.80",
+      "changePct": "-0.12%",
+      "positive": false
     }
   ],
   "releases": [
     {
-      "timeCairo": "17:00",
-      "event": "CB Consumer Confidence",
+      "timeCairo": "15:30",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "estimate": "0.2%",
+      "previous": "0.3%",
+      "actual": null
+    },
+    {
+      "timeCairo": "15:30",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "estimate": "4.3%",
+      "previous": "4.3%",
+      "actual": null
+    },
+    {
+      "timeCairo": "15:30",
+      "event": "Final GDP Price Index q/q",
       "impact": "Medium",
-      "estimate": "101.6",
-      "previous": "103.3",
+      "estimate": "1.9%",
+      "previous": "1.9%",
       "actual": null
     }
   ]
