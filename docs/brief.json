@@ -1,24 +1,24 @@
 {
-  "generatedAtCairo": "15:01 EET",
+  "generatedAtCairo": "16:43 EET",
   "summary": "Key US releases today (Cairo time): Core PCE Price Index m/m, Final GDP q/q. Delayed benchmark closes are updated below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "nan",
-      "changePct": "+nan%",
+      "price": "7,338.53",
+      "changePct": "-0.14%",
       "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "nan",
-      "changePct": "+nan%",
+      "price": "24,830.72",
+      "changePct": "-0.75%",
       "positive": false
     },
     {
       "name": "DJIA 30",
-      "price": "nan",
-      "changePct": "+nan%",
-      "positive": false
+      "price": "49,961.22",
+      "changePct": "+0.32%",
+      "positive": true
     },
     {
       "name": "Japan 225",
@@ -28,26 +28,26 @@
     },
     {
       "name": "US 10Y Yield",
-      "price": "5.01%",
-      "changePct": "+0.62%",
+      "price": "5.02%",
+      "changePct": "+0.16%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "17.18",
-      "changePct": "+1.06%",
+      "price": "17.36",
+      "changePct": "+2.12%",
       "positive": true
     },
     {
       "name": "Gold",
-      "price": "$3,615.40",
-      "changePct": "+0.22%",
-      "positive": true
+      "price": "$3,601.80",
+      "changePct": "-0.15%",
+      "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "53.80",
-      "changePct": "-0.12%",
+      "price": "53.83",
+      "changePct": "-0.06%",
       "positive": false
     }
   ],
