@@ -1,24 +1,24 @@
 {
-  "generatedAtCairo": "14:58 EET",
-  "summary": "No high- or medium-impact US macro releases scheduled today. Review overnight benchmark moves below.",
+  "generatedAtCairo": "17:27 EET",
+  "summary": "1 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,430.93",
-      "changePct": "+0.71%",
-      "positive": true
+      "price": "7,400.96",
+      "changePct": "-0.40%",
+      "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "25,187.15",
-      "changePct": "+0.63%",
-      "positive": true
+      "price": "25,002.39",
+      "changePct": "-0.73%",
+      "positive": false
     },
     {
       "name": "DJIA 30",
-      "price": "50,539.15",
-      "changePct": "+0.86%",
-      "positive": true
+      "price": "50,443.43",
+      "changePct": "-0.19%",
+      "positive": false
     },
     {
       "name": "Japan 225",
@@ -29,20 +29,20 @@
     {
       "name": "US 10Y Yield",
       "price": "5.03%",
-      "changePct": "+0.00%",
-      "positive": true
-    },
-    {
-      "name": "VIX",
-      "price": "14.82",
-      "changePct": "-5.48%",
+      "changePct": "-0.04%",
       "positive": false
     },
     {
-      "name": "Gold",
-      "price": "$3,646.70",
-      "changePct": "+0.78%",
+      "name": "VIX",
+      "price": "16.23",
+      "changePct": "+9.51%",
       "positive": true
+    },
+    {
+      "name": "Gold",
+      "price": "$3,607.50",
+      "changePct": "-1.07%",
+      "positive": false
     },
     {
       "name": "USD / EGP",
@@ -51,5 +51,14 @@
       "positive": false
     }
   ],
-  "releases": []
+  "releases": [
+    {
+      "timeCairo": "16:30",
+      "event": "President Trump Speaks",
+      "impact": "Medium",
+      "estimate": "\u2014",
+      "previous": "\u2014",
+      "actual": null
+    }
+  ]
 }
