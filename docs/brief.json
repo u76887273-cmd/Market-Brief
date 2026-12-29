@@ -1,64 +1,55 @@
 {
-  "generatedAtCairo": "17:27 EET",
-  "summary": "1 medium-impact US release(s) scheduled today (Cairo time). Review benchmark moves below.",
+  "generatedAtCairo": "16:28 EET",
+  "summary": "No high- or medium-impact US macro releases scheduled today. Review overnight benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,400.96",
-      "changePct": "-0.40%",
+      "price": "7,418.97",
+      "changePct": "-0.16%",
       "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "25,002.39",
-      "changePct": "-0.73%",
+      "price": "25,090.63",
+      "changePct": "-0.38%",
       "positive": false
     },
     {
       "name": "DJIA 30",
-      "price": "50,443.43",
-      "changePct": "-0.19%",
+      "price": "50,481.92",
+      "changePct": "-0.11%",
       "positive": false
     },
     {
       "name": "Japan 225",
-      "price": "60,245.04",
-      "changePct": "-0.61%",
-      "positive": false
+      "price": "60,755.81",
+      "changePct": "+1.35%",
+      "positive": true
     },
     {
       "name": "US 10Y Yield",
-      "price": "5.03%",
-      "changePct": "-0.04%",
-      "positive": false
+      "price": "5.07%",
+      "changePct": "+0.60%",
+      "positive": true
     },
     {
       "name": "VIX",
-      "price": "16.23",
-      "changePct": "+9.51%",
+      "price": "15.68",
+      "changePct": "+1.62%",
       "positive": true
     },
     {
       "name": "Gold",
-      "price": "$3,607.50",
-      "changePct": "-1.07%",
+      "price": "$3,601.60",
+      "changePct": "-0.04%",
       "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "53.83",
-      "changePct": "-0.11%",
+      "price": "53.75",
+      "changePct": "-0.25%",
       "positive": false
     }
   ],
-  "releases": [
-    {
-      "timeCairo": "16:30",
-      "event": "President Trump Speaks",
-      "impact": "Medium",
-      "estimate": "\u2014",
-      "previous": "\u2014",
-      "actual": null
-    }
-  ]
+  "releases": []
 }
