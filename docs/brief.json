@@ -1,55 +1,58 @@
 {
-  "generatedAtCairo": "16:28 EET",
-  "summary": "No high- or medium-impact US macro releases scheduled today. Review overnight benchmark moves below.",
+  "generatedAtCairo": "15:35 EET",
+  "summary": "Key US releases today (Cairo time): FOMC Meeting Minutes. Delayed benchmark closes are updated below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,418.97",
-      "changePct": "-0.16%",
+      "price": "7,393.40",
+      "changePct": "-0.34%",
       "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "25,090.63",
-      "changePct": "-0.38%",
+      "price": "24,936.33",
+      "changePct": "-0.61%",
       "positive": false
     },
     {
       "name": "DJIA 30",
-      "price": "50,481.92",
-      "changePct": "-0.11%",
+      "price": "50,455.94",
+      "changePct": "-0.05%",
       "positive": false
     },
     {
       "name": "Japan 225",
-      "price": "60,755.81",
-      "changePct": "+1.35%",
+      "price": "61,060.46",
+      "changePct": "+0.50%",
       "positive": true
     },
     {
       "name": "US 10Y Yield",
-      "price": "5.07%",
-      "changePct": "+0.60%",
+      "price": "5.09%",
+      "changePct": "+0.41%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "15.68",
-      "changePct": "+1.62%",
-      "positive": true
-    },
-    {
-      "name": "Gold",
-      "price": "$3,601.60",
-      "changePct": "-0.04%",
+      "price": "15.52",
+      "changePct": "-0.19%",
       "positive": false
     },
     {
       "name": "USD / EGP",
-      "price": "53.75",
-      "changePct": "-0.25%",
+      "price": "53.43",
+      "changePct": "-0.75%",
       "positive": false
     }
   ],
-  "releases": []
+  "releases": [
+    {
+      "timeCairo": "21:00",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "estimate": "\u2014",
+      "previous": "\u2014",
+      "actual": null
+    }
+  ]
 }
