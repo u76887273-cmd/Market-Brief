@@ -1,23 +1,23 @@
 {
-  "generatedAtCairo": "15:35 EET",
-  "summary": "Key US releases today (Cairo time): FOMC Meeting Minutes. Delayed benchmark closes are updated below.",
+  "generatedAtCairo": "15:49 EET",
+  "summary": "No high- or medium-impact US macro releases scheduled today. Review overnight benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,393.40",
-      "changePct": "-0.34%",
+      "price": "7,331.44",
+      "changePct": "-0.84%",
       "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "24,936.33",
-      "changePct": "-0.61%",
+      "price": "24,729.82",
+      "changePct": "-0.83%",
       "positive": false
     },
     {
       "name": "DJIA 30",
-      "price": "50,455.94",
-      "changePct": "-0.05%",
+      "price": "49,962.51",
+      "changePct": "-0.98%",
       "positive": false
     },
     {
@@ -28,31 +28,22 @@
     },
     {
       "name": "US 10Y Yield",
-      "price": "5.09%",
-      "changePct": "+0.41%",
+      "price": "5.15%",
+      "changePct": "+1.94%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "15.52",
-      "changePct": "-0.19%",
-      "positive": false
+      "price": "17.87",
+      "changePct": "+6.24%",
+      "positive": true
     },
     {
       "name": "USD / EGP",
-      "price": "53.43",
-      "changePct": "-0.75%",
+      "price": "53.20",
+      "changePct": "-1.04%",
       "positive": false
     }
   ],
-  "releases": [
-    {
-      "timeCairo": "21:00",
-      "event": "FOMC Meeting Minutes",
-      "impact": "High",
-      "estimate": "\u2014",
-      "previous": "\u2014",
-      "actual": null
-    }
-  ]
+  "releases": []
 }
