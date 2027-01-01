@@ -1,23 +1,23 @@
 {
-  "generatedAtCairo": "15:49 EET",
+  "generatedAtCairo": "16:25 EET",
   "summary": "No high- or medium-impact US macro releases scheduled today. Review overnight benchmark moves below.",
   "benchmarks": [
     {
       "name": "S&P 500",
-      "price": "7,331.44",
-      "changePct": "-0.84%",
+      "price": "7,265.61",
+      "changePct": "-0.90%",
       "positive": false
     },
     {
       "name": "Nasdaq",
-      "price": "24,729.82",
-      "changePct": "-0.83%",
+      "price": "24,493.17",
+      "changePct": "-0.96%",
       "positive": false
     },
     {
       "name": "DJIA 30",
-      "price": "49,962.51",
-      "changePct": "-0.98%",
+      "price": "49,520.78",
+      "changePct": "-0.88%",
       "positive": false
     },
     {
@@ -28,20 +28,20 @@
     },
     {
       "name": "US 10Y Yield",
-      "price": "5.15%",
-      "changePct": "+1.94%",
+      "price": "5.20%",
+      "changePct": "+2.85%",
       "positive": true
     },
     {
       "name": "VIX",
-      "price": "17.87",
-      "changePct": "+6.24%",
+      "price": "17.69",
+      "changePct": "+5.17%",
       "positive": true
     },
     {
       "name": "USD / EGP",
-      "price": "53.20",
-      "changePct": "-1.04%",
+      "price": "53.35",
+      "changePct": "-0.76%",
       "positive": false
     }
   ],
